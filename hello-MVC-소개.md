@@ -1,4 +1,3 @@
-# hello MVC 소개 #
 hello MVC는 기본적인 회원가입, 로그인 기능이 있는 웹 프로젝트입니다.
 
 * 사용 언어 및 라이브러리: Java, Sevlet, JSP, Lombok, JSTL
